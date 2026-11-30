@@ -73,7 +73,7 @@ oversight-main/
 └── readmeGeral.md            # Documentação geral
 ```
 
-Os arquivos de documentação estão nomeados como `readmeGeral.md`, `Frontend/readmeFrontend.md`, `Backend/oversight/readmeJava.md` e `analytics-python/readmePython.md`.
+Os arquivos de documentação estão nomeados como `README.md` (para a documentação geral), `Frontend/READMEFE.md` (para a documentação do frontend), `Backend/oversight/READMEJava.md` (para a documentação da API Java) e `analytics-python/READMEPython.md` (para a documentação do serviço Python).
 
 ## Executar o projeto localmente
 
