@@ -43,3 +43,7 @@ body {
   color: var(--color-ink);
   font-family: var(--font-sans);
 }
+
+button:enabled {
+  cursor: pointer;
+}
