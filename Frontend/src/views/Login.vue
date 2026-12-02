@@ -119,7 +119,6 @@ async function entrar() {
             <span class="text-borda">Não tem uma conta?</span>
             <RouterLink to="/cadastro" class="ml-1 hover:underline">Cadastrar-se</RouterLink>
           </p>
-          <RouterLink to="/esqueci-senha" class="hover:underline">Esqueci a senha</RouterLink>
         </div>
       </main>
     </div>

@@ -5,7 +5,6 @@ const routes = [
   { path: '/', name: 'home', component: () => import('../views/Home.vue') },
   { path: '/login', name: 'login', component: () => import('../views/Login.vue'), meta: { soVisitante: true } },
   { path: '/cadastro', name: 'cadastro', component: () => import('../views/Cadastro.vue'), meta: { soVisitante: true } },
-  { path: '/esqueci-senha', name: 'esqueciSenha', component: () => import('../views/EsqueciSenha.vue') },
   {
     path: '/app',
     component: () => import('../layouts/AppLayout.vue'),

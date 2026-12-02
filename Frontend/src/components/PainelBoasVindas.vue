@@ -1,5 +1,5 @@
 <template>
-  <!-- Painel verde usado nas telas de Login, Cadastro e Esqueci a senha (some no mobile) -->
+  <!-- Painel verde usado nas telas de Login e Cadastro (some no mobile) -->
   <aside
     class="relative hidden h-[807px] w-[526px] shrink-0 overflow-hidden rounded-[64px] bg-oliva bg-[url('/backgroundCard.png')] bg-cover bg-center lg:block"
   >
